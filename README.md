@@ -147,14 +147,14 @@ Headline KPIs and cross-page teaser visuals for quick-glance review.
 
 ### 2. Device & Browser Performance — *Does Platform Affect Conversion?*
 ![Device](Screenshots/Device_Browser.png) 
-- Mobile converts marginally better than desktop (1.39% vs 1.32%) — contrary to typical ecommerce assumptions
-- Edge converts 27% below average (0.98% vs 1.35%) despite meaningful traffic
+- Desktop drives the highest traffic and revenue, contributing 209K sessions and $183K in revenue, compared with mobile's 143K sessions and $129K
+- Chrome dominates both traffic and revenue across browsers, generating 245K sessions and approximately $220.10K in revenue, substantially ahead of Safari (86K sessions and $75.59K).
 
 ### 3. Marketing Channels — *Which Traffic Actually Converts?*
 ![Channels](Screenshots/MarketingChannels.png)
-- Organic drives the most volume (123K sessions) but converts modestly
+- Organic drives the highest traffic volume (123K sessions), but generates lower average revenue per session ($0.75) than referral.
 - Referral converts revenue 53% better than organic per session ($1.15 vs $0.75) despite far less traffic
-- CPC (paid) underperforms all organic channels at $0.54/session
+- CPC has the lowest average revenue per session ($0.54) among the listed traffic mediums, suggesting an opportunity to review paid traffic efficiency.
 
 ### 4. Geography — *Where Is Revenue Concentrated?*
 ![Geography](Screenshots/Geography.png)
